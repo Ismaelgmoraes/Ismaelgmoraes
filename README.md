@@ -24,5 +24,5 @@ Python · Django · JavaScript · Node.js · C# · SQL/MySQL · Git/GitHub · SA
 
 ## Contato
 
-- LinkedIn: https://www.linkedin.com/in/ismael-moraes-b7aa79222/
+- LinkedIn: https://www.linkedin.com/in/ismael-de-moraes-b7aa79222/
 - GitHub: https://github.com/Ismaelgmoraes
