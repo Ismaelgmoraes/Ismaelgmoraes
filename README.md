@@ -6,7 +6,7 @@ Profissional com experiência industrial desde 2002, atuando com materiais, requ
 
 ## Sobre mim
 
-- 🎓 Graduando em Engenharia de Software (Anhanguera, conclusão prevista em 2027); técnico em Automação Industrial (SENAI Ipatinga) e em Desenvolvimento de Sistemas.
+- 🎓 Graduando em Engenharia de Software (Anhanguera, conclusão prevista em 2027); técnico em Automação Industrial (SENAI Ipatinga, 2022) e em Desenvolvimento de Sistemas.
 - 🏭 Experiência com SAP MM e processos de logística industrial na Usiminas Mecânica.
 - 💻 Desenvolvo soluções para problemas reais de estoque, requisições e controle de materiais.
 - 🌱 Estudando Python, IA/Machine Learning, Docker/Kubernetes, DevOps e Segurança da Informação.
@@ -18,9 +18,17 @@ Profissional com experiência industrial desde 2002, atuando com materiais, requ
 - **[EstoquePro](https://github.com/Ismaelgmoraes/ProjetoEstoquePRO)** — Node.js, Express e MySQL, com arquitetura em camadas, importação CSV e relatórios.
 - **[Portal Premiado](https://github.com/Ismaelgmoraes/Projeto-Portal-Premiado)** — Django: sorteios, gamificação, pontos e painel do lojista com métricas.
 
+## Certificações e cursos
+
+- Business Intelligence com Power BI e Metodologia Ágil — SENAC Minas (2024)
+- Visão Geral do COBIT 2019 — Ka Solution (2025)
+- Novos Desenvolvimentos em IoT, Redes de Computadores e a Internet das Coisas, Sensores, Microcontroladores e Programação em IoT e Modelos de Gestão — Anhanguera (2024)
+- Acelere Sua Carreira 2025.2 – Engenharia de Software — UNOPAR EaD (2025)
+- Gestão de Pessoas e Atendimento ao Cliente — Sebrae (2025)
+
 ## Tecnologias
 
-Python · Django · JavaScript · Node.js · C# · SQL/MySQL · Git/GitHub · SAP MM · Excel
+Python · Django · JavaScript · Node.js · C# · SQL/MySQL · Git/GitHub · SAP MM · Power BI · Excel
 
 ## Contato
 
